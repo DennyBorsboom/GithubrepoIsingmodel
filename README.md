@@ -1,4 +1,4 @@
-# IsingDepressionModel
+# Ising Model for Depression
 
 This repository contains an R script and simulated data for fitting and simulating an Ising model of depressive symptoms. The script estimates an Ising model, visualizes the network, and runs time-series simulations under different connectivity and stress conditions.
 
