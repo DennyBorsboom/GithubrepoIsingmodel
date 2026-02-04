@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generic temp files
+*.tmp
+*.bak
+*~
